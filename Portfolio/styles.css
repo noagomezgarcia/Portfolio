@@ -1,0 +1,145 @@
+:root {
+    --fondo: #060607;
+    --azul-primario: #2ea8ff;
+    --morado-accent: #8a63e5;
+    --texto-claro: #e9eef3;
+    --texto-secundario: #aab3bb;
+    --plateado: #c8ced6;
+    --borde-sutil: rgba(255, 255, 255, 0.08);
+    --fondo-card: linear-gradient(180deg, rgba(20, 22, 26, 0.9), rgba(10, 12, 15, 0.95));
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background-color: var(--fondo); color: var(--texto-claro); font-family: "Poppins", sans-serif; line-height: 1.6; }
+a { text-decoration: none; }
+.contenedor { max-width: 1200px; margin: 0 auto; padding: 0 25px; }
+
+/* --- HEADER & NAV --- */
+.cabecera {
+    position: sticky; top: 0; z-index: 1000;
+    background: rgba(6, 6, 7, 0.85); backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--borde-sutil);
+    display: flex; justify-content: space-between; align-items: center; padding: 1rem 5%;
+}
+
+.logo { font-weight: 800; font-size: 1.2rem; }
+.logo-sound { color: var(--azul-primario); margin-left: 4px; }
+
+.lista-menu { display: flex; gap: 25px; list-style: none; }
+.enlace-menu { color: var(--texto-secundario); font-size: 0.9rem; }
+
+/* Botones Idioma Mejorados */
+.lang-switch { display: flex; gap: 4px; }
+.boton-lang {
+    background: transparent;
+    border: 1px solid var(--borde-sutil);
+    color: var(--texto-secundario);
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.boton-lang:hover, .boton-lang.active {
+    background: var(--azul-primario);
+    border-color: var(--azul-primario);
+    color: white;
+}
+
+/* --- HERO --- */
+.hero-artista { padding: 100px 0; }
+.hero-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 60px; align-items: center; }
+.titulo-hero { font-size: 3.5rem; line-height: 1.1; margin-bottom: 1rem; }
+.texto-gradiente { background: linear-gradient(90deg, #5fc2f0, #556efc); -webkit-background-clip: text; color: transparent; }
+.subtitulo-hero { color: var(--texto-secundario); font-size: 1.2rem; margin-bottom: 1.5rem; }
+.hero-descripcion { color: var(--plateado); margin-bottom: 2rem; max-width: 550px; }
+
+.hero-botones { display: flex; align-items: center; gap: 20px; }
+.boton-hero { padding: 14px 30px; border-radius: 50px; background: var(--morado-accent); color: white; font-weight: 600; display: inline-block; border: none; cursor: pointer; }
+.boton-outline { padding: 13px 28px; border-radius: 50px; border: 2px solid var(--borde-sutil); color: var(--texto-claro); font-weight: 600; transition: 0.3s; }
+.boton-outline:hover { border-color: var(--azul-primario); color: var(--azul-primario); }
+
+/* Contenedor que crea el borde de colores */
+.marco-imagen {
+    position: relative;
+    padding: 8px; /* Este padding define el grosor del borde */
+    background: linear-gradient(45deg, var(--azul-primario), var(--morado-accent));
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; /* Forma orgánica chula */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    transition: transform 0.5s ease;
+}
+
+/* Animación opcional al pasar el ratón */
+.marco-imagen:hover {
+    transform: scale(1.02) rotate(2deg);
+}
+
+/* La imagen dentro hereda la forma del borde */
+.img-hero {
+    width: 100%;
+    display: block;
+    border-radius: inherit; /* Copia la forma del marco */
+    object-fit: cover;
+    aspect-ratio: 1 / 1; /* Asegura que sea cuadrada para que la forma funcione */
+}
+
+/* --- TAGS (Cajitas) --- */
+.tags-container { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 25px; }
+.etiqueta {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--borde-sutil);
+    padding: 8px 16px;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: 0.3s;
+}
+.etiqueta:hover { background: var(--azul-primario); border-color: var(--azul-primario); color: white; transform: translateY(-3px); }
+
+/* --- LAYOUT & CARDS --- */
+.layout-grid-principal { display: grid; grid-template-columns: 2fr 1fr; gap: 50px; padding-bottom: 80px; }
+.seccion-v { margin-bottom: 60px; }
+.titulo-seccion { font-size: 1.5rem; margin-bottom: 30px; border-left: 4px solid var(--azul-primario); padding-left: 15px; }
+
+.card-detalle, .tarjeta-proyecto, .card-sidebar, .card-cv-sidebar { background: var(--fondo-card); border: 1px solid var(--borde-sutil); border-radius: 20px; padding: 25px; }
+
+.grid-proyectos { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+.tarjeta-proyecto { padding: 0; overflow: hidden; }
+.proyecto-img-container { height: 180px; overflow: hidden; }
+.proyecto-img-container img { width: 100%; height: 100%; object-fit: cover; }
+.proyecto-info { padding: 20px; }
+.tech-stack { color: var(--azul-primario); font-size: 0.7rem; font-weight: 700; text-transform: uppercase; margin-bottom: 5px; display: block; }
+
+/* --- CERTIFICADOS --- */
+.grid-certs { display: grid; gap: 15px; }
+.item-cert { display: flex; align-items: center; gap: 20px; padding: 15px; background: rgba(255,255,255,0.02); border-radius: 12px; border: 1px solid var(--borde-sutil); }
+.item-cert i { font-size: 1.5rem; color: var(--azul-primario); }
+.cert-nombre { display: block; font-weight: 600; font-size: 0.95rem; }
+.cert-org { font-size: 0.8rem; color: var(--texto-secundario); }
+
+/* --- SIDEBAR --- */
+.sidebar { display: flex; flex-direction: column; gap: 25px; } /* Sin sticky por petición */
+.cv-preview { background: #fff; height: 120px; border-radius: 10px; margin: 15px 0; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+.pdf-icon { font-size: 2.5rem; color: #f44336; z-index: 2; }
+.cv-skeleton { width: 100%; padding: 15px; position: absolute; opacity: 0.1; }
+.skeleton-line { height: 6px; background: #000; margin-bottom: 8px; border-radius: 3px; }
+
+/* --- FOOTER --- */
+.pie { background: #080809; padding: 60px 0; text-align: center; border-top: 1px solid var(--borde-sutil); }
+.redes-footer { display: flex; justify-content: center; gap: 30px; margin-bottom: 20px; }
+.redes-footer a { font-size: 1.5rem; color: var(--texto-secundario); transition: 0.3s; }
+.redes-footer a:hover { color: var(--azul-primario); }
+
+.w-100 { width: 100%; }
+
+@media (max-width: 992px) {
+    .hero-grid, .layout-grid-principal { grid-template-columns: 1fr; }
+    .hero-info { text-align: center; }
+    .hero-botones { justify-content: center; }
+    .hero-descripcion { margin: 0 auto 2rem; }
+}

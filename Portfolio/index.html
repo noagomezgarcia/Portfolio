@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Noa Gómez I García</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body class="fondo-oscuro">
+
+    <header class="cabecera">
+        <div class="logo">
+            <span class="logo-hybrid">NOA</span><span class="logo-sound">GÓMEZ</span>
+        </div>
+
+        <nav class="menu">
+            <ul class="lista-menu">
+                <li><a href="#sobre-mi" class="enlace-menu" data-i18n="nav_about">Sobre mí</a></li>
+                <li><a href="#proyectos" class="enlace-menu" data-i18n="nav_projects">Proyectos</a></li>
+                <li><a href="#cv" class="enlace-menu" data-i18n="nav_cv">CV</a></li>
+            </ul>
+        </nav>
+
+        <div class="lang-switch">
+            <button onclick="changeLanguage('ca')" class="boton-lang">CA</button>
+            <button onclick="changeLanguage('es')" class="boton-lang active">ES</button>
+            <button onclick="changeLanguage('en')" class="boton-lang">EN</button>
+        </div>
+    </header>
+
+    <section class="hero-artista contenedor">
+        <div class="hero-grid">
+            <div class="hero-info">
+                <h1 class="titulo-hero" data-i18n="hero_title">Hola, soy <span class="texto-gradiente">Noa</span></h1>
+                <h2 class="subtitulo-hero" data-i18n="hero_subtitle">Desarrolladora de Aplicaciones Multiplataforma</h2>
+                <p class="hero-descripcion" data-i18n="hero_desc">
+                    Especialista en unir el mundo de los Sistemas (SMX) con el Desarrollo de Software (DAM).
+                    Creo soluciones eficientes, escalables y bien estructuradas.
+                </p>
+                <div class="hero-botones">
+                    <a href="mailto:noa.gomez@email.com" class="boton-hero" data-i18n="btn_contact">Contactar</a>
+                    <a href="#proyectos" class="boton-outline" data-i18n="btn_projects">Ver Portfolio</a>
+                </div>
+            </div>
+            <div class="hero-imagen-wrapper">
+                <div class="marco-imagen">
+                    <img src="noa.jpg" alt="Noa Gómez" class="img-hero">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="contenedor layout-grid-principal">
+        <main class="contenido-principal">
+
+            <section id="sobre-mi" class="seccion-v">
+                <h2 class="titulo-seccion" data-i18n="sect_about">Sobre mí</h2>
+                <div class="card-detalle">
+                    <p class="texto-largo" data-i18n="about_text">
+                        Con una base sólida en sistemas microinformáticos y redes, actualmente estoy cursando DAM para
+                        llevar mis habilidades al siguiente nivel.
+                    </p>
+                    <div class="tags-container">
+                        <div class="etiqueta"><i class="fab fa-java"></i> Java</div>
+                        <div class="etiqueta"><i class="fas fa-code"></i> Kotlin</div>
+                        <div class="etiqueta"><i class="fas fa-database"></i> SQL</div>
+                        <div class="etiqueta"><i class="fab fa-linux"></i> Linux</div>
+                        <div class="etiqueta"><i class="fab fa-git-alt"></i> Git</div>
+                        <div class="etiqueta"><i class="fab fa-js"></i> JS / HTML / CSS</div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="proyectos" class="seccion-v">
+                <h2 class="titulo-seccion" data-i18n="sect_projects">Proyectos Destacados</h2>
+                <div class="grid-proyectos">
+                    <article class="tarjeta-proyecto">
+                        <div class="proyecto-img-container">
+                            <img src="https://via.placeholder.com/400x250/060607/2ea8ff?text=App+Gestión"
+                                alt="Proyecto 1">
+                        </div>
+                        <div class="proyecto-info">
+                            <span class="tech-stack">Java + MySQL</span>
+                            <h3 data-i18n="proj_1_title">Gestor de Incidencias</h3>
+                            <p data-i18n="proj_1_desc">Sistema de tickets para departamentos de IT.</p>
+                            <div class="proyecto-links">
+                                <a href="#" class="boton-enlace">GitHub <i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-proyecto">
+                        <div class="proyecto-img-container">
+                            <img src="https://via.placeholder.com/400x250/060607/8a63e5?text=Web+Erasmus"
+                                alt="Proyecto 2">
+                        </div>
+                        <div class="proyecto-info">
+                            <span class="tech-stack">HTML/CSS/JS</span>
+                            <h3 data-i18n="proj_2_title">Erasmus Blog</h3>
+                            <p data-i18n="proj_2_desc">Web documental sobre la experiencia internacional.</p>
+                            <div class="proyecto-links">
+                                <a href="#" class="boton-enlace">Demo <i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section id="certificados" class="seccion-v">
+                <h2 class="titulo-seccion" data-i18n="sect_certs">Certificados</h2>
+                <div class="grid-certs">
+                    <div class="item-cert">
+                        <i class="fas fa-certificate"></i>
+                        <div class="cert-info">
+                            <span class="cert-nombre">Erasmus+ Mobility</span>
+                            <span class="cert-org">República Checa - 2025</span>
+                        </div>
+                    </div>
+                    <div class="item-cert">
+                        <i class="fas fa-network-wired"></i>
+                        <div class="cert-info">
+                            <span class="cert-nombre">Cisco CCNA 1</span>
+                            <span class="cert-org">Networking Basics</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <aside class="sidebar">
+            <div class="card-sidebar">
+                <div class="sidebar-header">
+                    <h3><i class="fab fa-linkedin"></i> LinkedIn</h3>
+                    <a href="https://linkedin.com" target="_blank" class="btn-mini">Perfil</a>
+                </div>
+                <div class="linkedin-post-mock">
+                    <div class="post-header">
+                        <img src="https://via.placeholder.com/40x40" class="avatar-mini">
+                        <div class="post-meta">
+                            <span class="author-name">Noa Gómez</span>
+                            <span class="post-date" data-i18n="li_date">Hace 1 semana</span>
+                        </div>
+                    </div>
+                    <p class="post-content" data-i18n="li_post_text">¡Muy contenta de anunciar que he finalizado mis
+                        prácticas de Erasmus! 🇨🇿</p>
+                    <div class="post-image-placeholder"></div>
+                    <a href="#" class="boton-enlace-full" data-i18n="li_read_more">Leer más</a>
+                </div>
+
+                <div class="contacto-sidebar">
+                    <h4 data-i18n="contact_title">Contacto Rápido</h4>
+                    <div class="contacto-item"><i class="fas fa-envelope"></i> <span>noa.gomez@email.com</span></div>
+                    <div class="contacto-item"><i class="fab fa-github"></i> <span>github.com/noadev</span></div>
+                </div>
+            </div>
+
+            <div id="cv" class="card-cv-sidebar">
+                <h3 data-i18n="cv_title">¿Necesitas mi CV?</h3>
+                <div class="cv-preview">
+                    <i class="fas fa-file-pdf pdf-icon"></i>
+                    <div class="cv-skeleton">
+                        <div class="skeleton-line title"></div>
+                        <div class="skeleton-line"></div>
+                        <div class="skeleton-line short"></div>
+                    </div>
+                </div>
+                <a href="cv-es.pdf" download id="download-btn" class="boton-hero w-100">
+                    <i class="fas fa-download"></i> <span data-i18n="btn_download">Descargar CV</span>
+                </a>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="pie">
+        <div class="contenedor">
+            <div class="redes-footer">
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p>© 2026 Noa Gómez I García | <span data-i18n="footer_rights">Todos los derechos reservados.</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
